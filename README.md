@@ -12,7 +12,7 @@ This is a virtual machine that excecutes programs written using the Chip8 pseudo
 Install the dependencies and start the emulator (tested with Node.js 24):
 
 ```sh
-npm ci --legacy-peer-deps --ignore-scripts
+npm ci
 npm start
 ```
 
