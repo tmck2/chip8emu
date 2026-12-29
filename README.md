@@ -9,7 +9,14 @@ This is a virtual machine that excecutes programs written using the Chip8 pseudo
 
 ## Instructions
 
-> npm run start
+Install the dependencies and start the emulator (tested with Node.js 24):
+
+```sh
+npm ci --legacy-peer-deps --ignore-scripts
+npm start
+```
+
+The start command builds the Webpack bundle and serves it with Express; no separate Webpack dev server is required. Open [http://localhost:8080](http://localhost:8080) in your browser.
 
 Pick a game and click load
 
