@@ -25,7 +25,9 @@ module.exports = {
         {
           test: /\.pegjs$/i,
           exclude: /node_modules/,
-          loader: 'pegjs-loader'
+          loader: 'pegjs-loader',
+          // pegjs-loader expects a query string; preserve its default optimization.
+          options: 'optimize=speed'
         },
         {
           test: /\.(dms|ch8|rom)$/i,
